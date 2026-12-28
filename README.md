@@ -8,7 +8,7 @@
 
 1. 週一回でビデオ通話＆チャットで課題をレビュー&チェックしながら進めていきます。
 2. JavaScript や TypeScript の課題以外はデモサイトがあるので、そのデモサイトを見様見真似で作る形になります。
-3. 各課題の進め方は、ディレクトリトップにある REDAME.md を参照ください
+3. 下の一覧から課題を選び、各リポジトリの README に沿って進めてください。
 
 ### AI エージェントの使用について
 
@@ -30,33 +30,35 @@ AIエージェントを使用してコードを書かせる場合には、「理
 
 | No | 課題名 | AIエージェント使用 |
 |----|--------|--------------------|
-| 1 | [HTML/CSS (Sass, BEM) 課題](./0100-html-css) | - |
-| 2 | [JavaScript 課題]( ./0200-js-base) | - |
-| 3 | [TODO アプリ (HTML/CSS, JS) 課題](./0300-js-dom-todo) | - |
-| 4 | [TODO アプリ (React) 課題](./0400-react-todo) | - |
-| 5 | [TypeScript 課題](./0500-ts-base) | - |
-| 6 | [TODO アプリ (Next.js, Context API, HTTP) 課題](./0600-next-context-api) | ◯ |
-| 7 | [サーバサイド ・ Web API (Express.js + PostgreSQL) 課題](./0700-express-web-api) | ◯ |
+| 1 | [HTML/CSS (Sass, BEM) 課題](https://github.com/version1-workspace/ws-01-0101-html-css) | - |
+| 2 | [JavaScript 課題](https://github.com/version1-workspace/ws-01-0102-js-base) | - |
+| 3 | [TODO アプリ (HTML/CSS, JS) 課題](https://github.com/version1-workspace/ws-01-0103-js-dom-todo) | - |
+| 4 | [TODO アプリ (React) 課題](https://github.com/version1-workspace/ws-01-0104-react-todo) | - |
+| 5 | [TypeScript 課題](https://github.com/version1-workspace/ws-01-0105-ts-base) | - |
+| 6 | [TODO アプリ (Next.js, Context API, HTTP) 課題](https://github.com/version1-workspace/ws-01-0106-next-context-api) | ◯ |
+| 7 | [サーバサイド ・ Web API (Express.js + PostgreSQL) 課題](https://github.com/version1-workspace/ws-01-0107-express-web-api) | ◯ |
 
 
 
 ## 課題リポジトリをローカルにクローン
 
-それぞれの課題始める前にこちらのリポジトリを下記の手順でクローンして始めてください。
+課題 1・2・3・5 は、一覧から対象のリポジトリを開き、以下の手順でフォークしてクローンしてください。
+
+課題 4・6・7 は、各 README に沿って自分のアカウントに新しいリポジトリを作成してください。
 
 ※ Gitが初めての方は下記を参照ください。
 - [プログラミングを学ぶ前に始めるGit入門](https://version-1workspace.gitbook.io/git/)
 
-### 1. 課題を始める前にリポジトリ をフォーク
+### 1. 課題のリポジトリをフォーク
 
 - [GitHubフォークのやり方](https://version-1workspace.gitbook.io/github/how-to-fork)
 
 本体のリポジトリに更新が入った場合は下記手順でブランチを更新してください。
 [フォークを同期する](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork#syncing-a-fork-branch-from-the-web-ui)
 
-### 2. リポジトリ をクローン
+### 2. リポジトリをクローン
 
-フォークをリポジトリしてクローン
+自分のアカウントにフォークしたリポジトリの URL を使います。
 
 ```bash
 git clone [fork したリポジトリの URL]
@@ -66,4 +68,4 @@ git clone [fork したリポジトリの URL]
 
 ### 3. 課題を開始
 
-上記コマンドでリポジトリがクローンされたことを確認して課題を始めてください。
+クローンしたディレクトリに移動し、README の手順に沿って課題を始めてください。
